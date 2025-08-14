@@ -1,5 +1,5 @@
-This is a pet-project todo-app. Created by using Next.js
-Used tools like: CRUD, useRouter, useStage, TailwindCSS, Daisy UI, React-icons, uuid
+This is a pet-project todo-app. Created by using Next.js. <br />
+Used tools like: CRUD, json-server, useRouter, useStage, TailwindCSS, Daisy UI, React-icons, uuid
 
 ## Getting Started
 
