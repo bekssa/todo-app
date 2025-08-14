@@ -1,0 +1,24 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "text": "Learn Next.js"
+    },
+    {
+      "id": "2",
+      "text": "Build a ToDo App"
+    },
+    {
+      "id": "3",
+      "text": "Go to intern"
+    },
+    {
+      "id": "4",
+      "text": "First bug"
+    },
+    {
+      "id": "5",
+      "text": "Burning at a work"
+    }
+  ]
+}
